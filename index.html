@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ZeroTab — Split trips, not friendships.</title>
+  <meta name="description" content="Zero-login, offline-first group expense splitter for iOS. Fewer transfers, thermal receipt export, private iCloud sync, $3.99 once." />
+  <style>
+    :root {
+      --bg: #F6F4EE;
+      --surface: #FFFFFF;
+      --ink: #111111;
+      --ink2: #555550;
+      --ink3: #8E8E87;
+      --accent: #D94E2A;
+      --hair: rgba(17, 17, 17, 0.10);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", system-ui, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 48px 24px 80px; }
+    header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 24px; border-bottom: 1px solid var(--hair); }
+    .brand { font-weight: 700; font-size: 18px; letter-spacing: -0.02em; display: inline-flex; align-items: center; gap: 8px; text-decoration: none; color: var(--ink); }
+    .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--accent); display: inline-block; }
+    nav { display: flex; gap: 20px; font-size: 14px; }
+    nav a { color: var(--ink2); text-decoration: none; }
+    nav a:hover { color: var(--ink); }
+    h1 { font-size: clamp(32px, 6vw, 44px); line-height: 1.1; letter-spacing: -0.03em; margin: 44px 0 14px; }
+    .lead { font-size: 18px; color: var(--ink2); margin: 0 0 32px; max-width: 560px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin: 32px 0 48px; }
+    .card { background: var(--surface); border: 1px solid var(--hair); border-radius: 16px; padding: 20px; }
+    .card h3 { margin: 0 0 6px; font-size: 15px; letter-spacing: -0.01em; }
+    .card p { margin: 0; font-size: 14px; color: var(--ink2); }
+    section { padding-top: 36px; margin-top: 36px; border-top: 1px solid var(--hair); }
+    h2 { font-size: 22px; letter-spacing: -0.02em; margin: 0 0 12px; }
+    p, li { font-size: 15px; color: var(--ink2); }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    .pill { display: inline-block; font-size: 12px; font-weight: 600; color: var(--accent); background: rgba(217, 78, 42, 0.10); padding: 4px 10px; border-radius: 999px; margin-bottom: 10px; }
+    .btn { display: inline-block; background: var(--ink); color: #FFF; text-decoration: none; font-size: 14px; font-weight: 600; padding: 12px 20px; border-radius: 999px; }
+    .btn:hover { opacity: 0.88; }
+    footer { margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--hair); font-size: 13px; color: var(--ink3); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    footer a { color: var(--ink2); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="index.html"><span class="dot"></span>ZeroTab</a>
+      <nav>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Split trips,<br />not friendships.</h1>
+      <p class="lead">A zero-login, offline-first group expense splitter for iOS. Track multi-currency trips, calculate the exact minimum transfers, and share a crisp thermal receipt — no accounts, no ads, no subscriptions.</p>
+      <a class="btn" href="support.html">Get Support</a>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Zero Login</h3>
+          <p>Open the app and start splitting immediately. Never force friends to create an account.</p>
+        </div>
+        <div class="card">
+          <h3>Exact Minimum Transfers</h3>
+          <p>Integer cent precision and subset optimization cut messy group IOUs down to the fewest payments.</p>
+        </div>
+        <div class="card">
+          <h3>Private iCloud Sync</h3>
+          <p>Your tabs stay on your device and sync privately across your Apple devices via iCloud.</p>
+        </div>
+      </div>
+
+      <section id="privacy">
+        <span class="pill">Privacy First</span>
+        <h2>Privacy Summary</h2>
+        <p>ZeroTab does not collect, track, sell, or store any personal data on external servers. There are no user accounts, no analytics SDKs, and no advertising trackers. Read the full <a href="privacy.html">Privacy Policy</a>.</p>
+      </section>
+
+      <section id="support">
+        <h2>Need Help?</h2>
+        <p>Questions about iCloud sync, multi-currency rates, or restoring your Lifetime Pro purchase? Visit the <a href="support.html">Support &amp; FAQ</a> page.</p>
+      </section>
+    </main>
+
+    <footer>
+      <span>&copy; 2026 ZeroTab. All rights reserved.</span>
+      <span><a href="privacy.html">Privacy</a> &middot; <a href="support.html">Support</a></span>
+    </footer>
+  </div>
+</body>
+</html>

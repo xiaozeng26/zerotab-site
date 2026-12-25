@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Support — ZeroTab</title>
+  <style>
+    :root { --bg: #F6F4EE; --surface: #FFFFFF; --ink: #111111; --ink2: #555550; --ink3: #8E8E87; --accent: #D94E2A; --hair: rgba(17,17,17,0.10); }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 48px 24px 80px; }
+    header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 24px; border-bottom: 1px solid var(--hair); }
+    .brand { font-weight: 700; font-size: 18px; letter-spacing: -0.02em; display: inline-flex; align-items: center; gap: 8px; text-decoration: none; color: var(--ink); }
+    .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--accent); }
+    nav { display: flex; gap: 20px; font-size: 14px; }
+    nav a { color: var(--ink2); text-decoration: none; }
+    h1 { font-size: 32px; letter-spacing: -0.02em; margin: 36px 0 12px; }
+    .faq { background: var(--surface); border: 1px solid var(--hair); border-radius: 16px; padding: 20px 22px; margin-bottom: 14px; }
+    .faq h3 { margin: 0 0 6px; font-size: 16px; }
+    .faq p { margin: 0; font-size: 14px; color: var(--ink2); }
+    .contact { margin-top: 32px; padding: 24px; background: var(--ink); color: #FFF; border-radius: 16px; }
+    .contact h2 { margin: 0 0 8px; font-size: 18px; }
+    .contact p { margin: 0 0 14px; font-size: 14px; color: rgba(255,255,255,0.75); }
+    .contact a { color: #FFF; font-weight: 600; text-decoration: underline; }
+    footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--hair); font-size: 13px; color: var(--ink3); }
+    footer a { color: var(--ink2); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="index.html"><span class="dot"></span>ZeroTab</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <h1>Support &amp; FAQ</h1>
+
+    <div class="faq">
+      <h3>How do I restore my Lifetime Pro purchase on a new iPhone?</h3>
+      <p>Open ZeroTab &rarr; tap <strong>Settings</strong> (top right) &rarr; tap <strong>Restore Purchases</strong>. Make sure you are signed in with the same Apple ID used for the original purchase.</p>
+    </div>
+
+    <div class="faq">
+      <h3>How does iCloud sync work without an account?</h3>
+      <p>ZeroTab uses your Apple ID's private iCloud container automatically. As long as iCloud Drive is enabled in iOS Settings, your active and settled tabs sync seamlessly between your iPhone and iPad.</p>
+    </div>
+
+    <div class="faq">
+      <h3>Does ZeroTab work offline on flights or abroad?</h3>
+      <p>Yes. Creating tabs, logging expenses, splitting bills, settling transfers, and exporting receipts work 100% offline. Multi-currency expenses use cached or built-in reference rates when offline.</p>
+    </div>
+
+    <div class="faq">
+      <h3>How are odd cents handled when splitting equally?</h3>
+      <p>ZeroTab computes everything in exact integer minor units (cents or yen) — never floating-point decimals. Any indivisible remainder cent is deterministically assigned so the total always balances to the exact cent.</p>
+    </div>
+
+    <div class="contact">
+      <h2>Still need help?</h2>
+      <p>Email us anytime and we'll get back to you within 24–48 hours.</p>
+      <a href="mailto:zeng.apps@outlook.com">zeng.apps@outlook.com</a>
+    </div>
+
+    <footer>
+      <a href="index.html">&larr; Back to ZeroTab</a> &middot; <a href="privacy.html">Privacy Policy</a>
+    </footer>
+  </div>
+</body>
+</html>
